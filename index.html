@@ -42,7 +42,8 @@
     h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.8rem,4.5vw,2.6rem);margin:0 0 8px;line-height:1.2}
     .lede{margin:0;max-width:640px;color:#d3dee6;font-size:1.05rem}
     main{max-width:1120px;margin:-20px auto 0;padding:0 20px 40px}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:820px;margin:0 auto}
+    .lang-note{max-width:820px;margin:14px auto 0;text-align:center;color:var(--muted);font-size:.93rem}
     .hub{background:var(--card);border-radius:16px;box-shadow:var(--shadow);border-top:6px solid var(--accent);padding:22px 20px 20px;display:flex;flex-direction:column;min-width:0}
     .hub.hf{--accent:var(--hf);--deep:var(--hf-deep);--soft:var(--hf-soft)}
     .hub.pa{--accent:var(--pa);--deep:var(--pa-deep);--soft:var(--pa-soft)}
@@ -60,7 +61,7 @@
     ul.links a:hover,ul.links a:focus-visible{border-color:var(--accent);background:var(--soft)}
     .note{margin:22px 0 0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--muted);font-size:.93rem}
     footer{max-width:1120px;margin:0 auto;padding:0 20px 28px;color:var(--muted);font-size:.88rem}
-    @media (max-width:960px){.grid{grid-template-columns:1fr;gap:16px}}
+    @media (max-width:760px){.grid{grid-template-columns:1fr;gap:16px}}
     @media (max-width:420px){
       .top-inner{padding:12px 14px}
       .brand strong{font-size:.98rem}
@@ -92,7 +93,7 @@
     <div class="hero-inner">
       <p class="eyebrow" data-en="Study materials" data-zh="学习资料">Study materials</p>
       <h1 data-en="Nursing Study Hubs" data-zh="护理学习中心">Nursing Study Hubs</h1>
-      <p class="lede" data-en="Review guides, practice tests and concept maps for Healthcare Foundations and Pathophysiology, in English and Simplified Chinese." data-zh="护理学基础与病理生理学的复习指南、练习测试和概念图，提供英文版和简体中文版。">Review guides, practice tests and concept maps for Healthcare Foundations and Pathophysiology, in English and Simplified Chinese.</p>
+      <p class="lede" data-en="Review guides, practice tests and concept maps for Healthcare Foundations and Pathophysiology. Use the English / 简体中文 switch to choose your language." data-zh="护理学基础与病理生理学的复习指南、练习测试和概念图。下方链接将打开简体中文版。">Review guides, practice tests and concept maps for Healthcare Foundations and Pathophysiology. Use the English / 简体中文 switch to choose your language.</p>
     </div>
   </section>
 
@@ -103,14 +104,14 @@
         <h2 id="hf-title" data-en="Healthcare Foundations" data-zh="护理学基础 (Healthcare Foundations)">Healthcare Foundations</h2>
         <p class="book" data-en="Taylor's Fundamentals of Nursing, 10th ed." data-zh="Taylor《护理学基础》第 10 版">Taylor's Fundamentals of Nursing, 10th ed.</p>
         <p class="desc" data-en="Chapter review guides (with images or text-only PDFs), graded practice tests with instant feedback and rationales, and the NANDA/NOC/NIC study page." data-zh="章节复习指南（含图版或纯文字版 PDF）、带即时反馈和解析的评分练习测试，以及 NANDA/NOC/NIC 学习页面。">Chapter review guides (with images or text-only PDFs), graded practice tests with instant feedback and rationales, and the NANDA/NOC/NIC study page.</p>
-        <a class="open" href="https://antonetti12.github.io/healthcare-foundations-hub/" data-en="Open the Healthcare Foundations hub" data-zh="打开护理学基础学习中心（英文）">Open the Healthcare Foundations hub</a>
+        <a class="open" data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/" href="https://antonetti12.github.io/healthcare-foundations-hub/" data-en="Open the Healthcare Foundations hub" data-zh="打开护理学基础学习中心">Open the Healthcare Foundations hub</a>
         <p class="links-label" data-en="Jump to" data-zh="快速进入">Jump to</p>
         <ul class="links">
-          <li><a href="https://antonetti12.github.io/healthcare-foundations-hub/review-guides/index.html" data-en="Review Guides" data-zh="章节复习指南">Review Guides</a></li>
-          <li><a href="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/index.html" data-en="Practice Tests" data-zh="练习测试">Practice Tests</a></li>
-          <li><a href="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/exam1-mock.html" data-en="Exam 1 Timed Mock" data-zh="考试 1 限时模拟">Exam 1 Timed Mock</a></li>
-          <li><a href="https://antonetti12.github.io/healthcare-foundations-hub/nanda/index.html" data-en="NANDA/NOC/NIC Library" data-zh="NANDA/NOC/NIC 资料库">NANDA/NOC/NIC Library</a></li>
-          <li><a href="https://antonetti12.github.io/healthcare-foundations-hub/downloads/index.html" data-en="Downloads" data-zh="下载">Downloads</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/review-guides/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/review-guides/index.html" href="https://antonetti12.github.io/healthcare-foundations-hub/review-guides/index.html" data-en="Review Guides" data-zh="章节复习指南">Review Guides</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/practice-tests/index.html" href="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/index.html" data-en="Practice Tests" data-zh="练习测试">Practice Tests</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/exam1-mock.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/practice-tests/exam1-mock.html" href="https://antonetti12.github.io/healthcare-foundations-hub/practice-tests/exam1-mock.html" data-en="Exam 1 Timed Mock" data-zh="考试 1 限时模拟">Exam 1 Timed Mock</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/nanda/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/nanda/index.html" href="https://antonetti12.github.io/healthcare-foundations-hub/nanda/index.html" data-en="NANDA/NOC/NIC Library" data-zh="NANDA/NOC/NIC 资料库">NANDA/NOC/NIC Library</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/healthcare-foundations-hub/downloads/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/hf/downloads/index.html" href="https://antonetti12.github.io/healthcare-foundations-hub/downloads/index.html" data-en="Downloads" data-zh="下载">Downloads</a></li>
         </ul>
       </article>
 
@@ -119,39 +120,20 @@
         <h2 id="pa-title" data-en="Pathophysiology" data-zh="病理生理学 (Pathophysiology)">Pathophysiology</h2>
         <p class="book" data-en="Gould's Pathophysiology for the Health Professions, 8th ed." data-zh="Gould《健康专业病理生理学》第 8 版">Gould's Pathophysiology for the Health Professions, 8th ed.</p>
         <p class="desc" data-en="Lecture slides and study docs from the course, practice quizzes, 337 one-page concept maps, weekly quiz reviews and chapter review guides." data-zh="课程课件与学习文档、练习测验、337 张单页概念图、每周测验复习和章节复习指南。">Lecture slides and study docs from the course, practice quizzes, 337 one-page concept maps, weekly quiz reviews and chapter review guides.</p>
-        <a class="open" href="https://antonetti12.github.io/patho-study-hub/" data-en="Open the Pathophysiology hub" data-zh="打开病理生理学学习中心（英文）">Open the Pathophysiology hub</a>
+        <a class="open" data-href-en="https://antonetti12.github.io/patho-study-hub/" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/" href="https://antonetti12.github.io/patho-study-hub/" data-en="Open the Pathophysiology hub" data-zh="打开病理生理学学习中心">Open the Pathophysiology hub</a>
         <p class="links-label" data-en="Jump to" data-zh="快速进入">Jump to</p>
         <ul class="links">
-          <li><a href="https://antonetti12.github.io/patho-study-hub/review-guides/index.html" data-en="Review Guides" data-zh="章节复习指南">Review Guides</a></li>
-          <li><a href="https://antonetti12.github.io/patho-study-hub/concept-maps/index.html" data-en="Concept Maps" data-zh="概念图">Concept Maps</a></li>
-          <li><a href="https://antonetti12.github.io/patho-study-hub/quiz-reviews/index.html" data-en="Weekly Quiz Reviews" data-zh="每周测验复习">Weekly Quiz Reviews</a></li>
-          <li><a href="https://antonetti12.github.io/patho-study-hub/practice/index.html" data-en="Practice Tests" data-zh="练习测验">Practice Tests</a></li>
-          <li><a href="https://antonetti12.github.io/patho-study-hub/powerpoints/index.html" data-en="PowerPoints" data-zh="课件">PowerPoints</a></li>
-          <li><a href="https://antonetti12.github.io/patho-study-hub/docs/index.html" data-en="Study Docs" data-zh="学习文档">Study Docs</a></li>
-        </ul>
-      </article>
-
-      <article class="hub zh" aria-labelledby="zh-title" lang="zh-CN">
-        <span class="tag">简体中文</span>
-        <h2 id="zh-title" data-en="Simplified Chinese Study Hub" data-zh="简体中文学习中心">Simplified Chinese Study Hub</h2>
-        <p class="book" data-en="简体中文学习中心 · Healthcare Foundations + Pathophysiology" data-zh="护理学基础 + 病理生理学">简体中文学习中心 · Healthcare Foundations + Pathophysiology</p>
-        <p class="desc" data-en="Both study sites translated into Simplified Chinese, with English terms in parentheses for key medical terms. Answers match the English version." data-zh="两个学习网站的简体中文版，关键医学术语附有英文原文。答案与英文版一致。">Both study sites translated into Simplified Chinese, with English terms in parentheses for key medical terms. Answers match the English version.</p>
-        <a class="open" href="https://antonetti12.github.io/study-hub-zh/" data-en="Open the Chinese study hub" data-zh="打开中文学习中心">Open the Chinese study hub</a>
-        <p class="links-label" data-en="Jump to" data-zh="快速进入">Jump to</p>
-        <ul class="links">
-          <li><a href="https://antonetti12.github.io/study-hub-zh/" data-en="Chinese Hub Home" data-zh="中文学习中心首页">Chinese Hub Home</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/hf/index.html" data-en="Healthcare Foundations (护理学基础)" data-zh="护理学基础">Healthcare Foundations (护理学基础)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/hf/review-guides/index.html" data-en="HF Review Guides (Chinese)" data-zh="护理学基础 · 章节复习指南">HF Review Guides (Chinese)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/hf/practice-tests/index.html" data-en="HF Practice Tests (Chinese)" data-zh="护理学基础 · 练习测试">HF Practice Tests (Chinese)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/hf/nanda/index.html" data-en="NANDA/NOC/NIC Library (Chinese)" data-zh="护理学基础 · NANDA/NOC/NIC 资料库">NANDA/NOC/NIC Library (Chinese)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/patho/index.html" data-en="Pathophysiology (病理生理学)" data-zh="病理生理学">Pathophysiology (病理生理学)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/patho/review-guides/index.html" data-en="Patho Review Guides (Chinese)" data-zh="病理生理学 · 章节复习指南">Patho Review Guides (Chinese)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/patho/concept-maps/index.html" data-en="Patho Concept Maps (Chinese)" data-zh="病理生理学 · 概念图">Patho Concept Maps (Chinese)</a></li>
-          <li><a href="https://antonetti12.github.io/study-hub-zh/patho/quiz-reviews/index.html" data-en="Patho Weekly Quiz Reviews (Chinese)" data-zh="病理生理学 · 每周测验复习">Patho Weekly Quiz Reviews (Chinese)</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/review-guides/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/review-guides/index.html" href="https://antonetti12.github.io/patho-study-hub/review-guides/index.html" data-en="Review Guides" data-zh="章节复习指南">Review Guides</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/concept-maps/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/concept-maps/index.html" href="https://antonetti12.github.io/patho-study-hub/concept-maps/index.html" data-en="Concept Maps" data-zh="概念图">Concept Maps</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/quiz-reviews/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/quiz-reviews/index.html" href="https://antonetti12.github.io/patho-study-hub/quiz-reviews/index.html" data-en="Weekly Quiz Reviews" data-zh="每周测验复习">Weekly Quiz Reviews</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/practice/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/practice/index.html" href="https://antonetti12.github.io/patho-study-hub/practice/index.html" data-en="Practice Tests" data-zh="练习测验">Practice Tests</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/powerpoints/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/powerpoints/index.html" href="https://antonetti12.github.io/patho-study-hub/powerpoints/index.html" data-en="PowerPoints" data-zh="课件">PowerPoints</a></li>
+          <li><a data-href-en="https://antonetti12.github.io/patho-study-hub/docs/index.html" data-href-zh="https://antonetti12.github.io/study-hub-zh/patho/docs/index.html" href="https://antonetti12.github.io/patho-study-hub/docs/index.html" data-en="Study Docs" data-zh="学习文档">Study Docs</a></li>
         </ul>
       </article>
     </div>
 
+    <p class="lang-note" data-en="Prefer Simplified Chinese? Choose 简体中文 at the top right. The links will open the Chinese versions." data-zh="需要英文版？点击右上角的 English，链接将打开英文版。">Prefer Simplified Chinese? Choose 简体中文 at the top right. The links will open the Chinese versions.</p>
     <p class="note" data-en="Study aids made by a classmate. They are not a replacement for the textbooks or your instructor's requirements." data-zh="本站为同学制作的学习辅助资料，不能替代教材或老师的要求。">Study aids made by a classmate. They are not a replacement for the textbooks or your instructor's requirements.</p>
   </main>
 
@@ -166,6 +148,7 @@
         document.title=zh?titles.zh:titles.en;
         document.querySelectorAll('[data-en]').forEach(function(el){el.textContent=zh?el.getAttribute('data-zh'):el.getAttribute('data-en');});
         document.querySelectorAll('[data-aria-en]').forEach(function(el){el.setAttribute('aria-label',zh?el.getAttribute('data-aria-zh'):el.getAttribute('data-aria-en'));});
+        document.querySelectorAll('[data-href-en]').forEach(function(a){a.href=zh?a.getAttribute('data-href-zh'):a.getAttribute('data-href-en');});
         document.querySelectorAll('[data-set-lang]').forEach(function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-set-lang')===(zh?'zh':'en')));});
         try{localStorage.setItem('masterHubLang',zh?'zh':'en');}catch(e){}
       }
